@@ -4,7 +4,7 @@ class Solution:
             result.append(subset.copy())
             return
 
-        if total > target:
+        elif total > target:
             return
 
         if index >= len(nums):
