@@ -11,10 +11,10 @@ class Solution:
                 while len(stack) != 0 and stack[-1] > 0 and stack[-1] < abs(nums[i]):
                     stack.pop()
 
-                if len(stack) != 0 and stack[-1] == abs(nums[i]):                    
+                if len(stack) != 0 and stack[-1] == abs(nums[i]):
                     stack.pop()
 
-                elif len(stack) == 0 or stack[-1] <0:
+                elif len(stack) == 0 or stack[-1] < 0:
                     stack.append(nums[i])
 
         return stack
