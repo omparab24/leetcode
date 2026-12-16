@@ -1,9 +1,9 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        n =  len(s)
-        my_dict = {}
-        right = 0
+        n = len(s)
         left = 0
+        right = 0
+        my_dict = {}
         maxi = 0
 
         while right < n:
