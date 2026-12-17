@@ -11,10 +11,10 @@ class Solution:
 
             if len(my_dict) > 2:
                 my_dict[nums[left]] -= 1
+
                 if my_dict[nums[left]] == 0:
                     del my_dict[nums[left]]
                 left += 1
-                   
 
             if len(my_dict) <= 2:
                 maxi = max(maxi,right-left+1)
