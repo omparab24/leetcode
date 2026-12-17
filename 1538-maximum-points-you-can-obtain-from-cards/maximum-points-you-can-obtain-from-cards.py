@@ -10,7 +10,7 @@ class Solution:
 
         for i in range(0,k):
             left_sum += nums[i]
-        
+
         maxi = left_sum
         right_ind = n-1
 
