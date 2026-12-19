@@ -5,19 +5,20 @@ class Solution:
         curr_sum = 0
         count = 0
 
-        for i in range(k):
+        for i in range(0,k):
             curr_sum += arr[i]
 
-        if curr_sum / k >= threshold:
+        if curr_sum/k >= threshold:
             count += 1
 
-        for i in range(k, n):
+        for i in range(k,n):
             curr_sum += arr[i]
             curr_sum -= arr[i-k]
 
-            avg = curr_sum / k
+            avg = curr_sum/k
 
             if avg >= threshold:
                 count += 1
-    
+
+
         return count
