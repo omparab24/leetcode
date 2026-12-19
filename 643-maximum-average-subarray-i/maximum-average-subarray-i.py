@@ -3,7 +3,7 @@ class Solution:
         n = len(nums)
         curr_sum = 0
 
-        for i in range(0,k):
+        for i in range(0, k):
             curr_sum += nums[i]
 
         max_avg = curr_sum/k
@@ -15,4 +15,4 @@ class Solution:
             avg = curr_sum/k
             max_avg = max(max_avg,avg)
 
-        return max_avg        
+        return max_avg
